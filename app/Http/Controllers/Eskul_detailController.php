@@ -19,4 +19,4 @@ class EkskulController extends Controller
         return view('showekskul', compact('ekskuls'));
     }
     
-}
+} 
